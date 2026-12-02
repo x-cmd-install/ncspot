@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 700 · **Open PRs**: 16 · **Closed issues**: 578 · **Open issues**: 188 · **Commits**: 1429
+- **Releases**: 58 · **Merged PRs**: 700 · **Open PRs**: 17 · **Closed issues**: 578 · **Open issues**: 188 · **Commits**: 1429
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 6 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-02 | 1 | 21 | 2 | 1 | 0 | 20 |
-| 90d | 2026-09-02 | 2 | 29 | 2 | 3 | 1 | 32 |
-| last180d | 2026-06-04 | 3 | 49 | 6 | 6 | 5 | 53 |
-| 360d | 2025-12-06 | 5 | 85 | 6 | 14 | 19 | 89 |
-| last720d | 2024-12-11 | 9 | 156 | 9 | 53 | 66 | 176 |
+| 30d | 2026-11-02 | 1 | 5 | 1 | 0 | 0 | 5 |
+| last60d | 2026-10-03 | 1 | 21 | 3 | 1 | 0 | 20 |
+| 90d | 2026-09-03 | 2 | 29 | 3 | 3 | 1 | 32 |
+| last180d | 2026-06-05 | 3 | 49 | 7 | 5 | 5 | 53 |
+| 360d | 2025-12-07 | 5 | 85 | 7 | 14 | 19 | 89 |
+| last720d | 2024-12-12 | 9 | 156 | 10 | 53 | 65 | 176 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for ncspot lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:28:59Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:17:08Z._
