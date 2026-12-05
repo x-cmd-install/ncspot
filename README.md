@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,823 · **Forks**: 283 · **Open issues**: 766 · **Contributors**: 101
+- **Stars**: 6,825 · **Forks**: 284 · **Open issues**: 766 · **Contributors**: 101
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 700 · **Open PRs**: 20 · **Closed issues**: 578 · **Open issues**: 188 · **Commits**: 1429
+- **Releases**: 58 · **Merged PRs**: 700 · **Open PRs**: 21 · **Closed issues**: 578 · **Open issues**: 188 · **Commits**: 1429
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 5 | 4 | 0 | 0 | 5 |
-| last60d | 2026-10-05 | 1 | 20 | 6 | 1 | 0 | 20 |
-| 90d | 2026-09-05 | 2 | 29 | 6 | 2 | 1 | 32 |
-| last180d | 2026-06-07 | 3 | 49 | 10 | 5 | 5 | 53 |
-| 360d | 2025-12-09 | 5 | 83 | 10 | 14 | 19 | 89 |
-| last720d | 2024-12-14 | 9 | 156 | 13 | 53 | 65 | 176 |
+| 30d | 2026-11-05 | 1 | 5 | 5 | 0 | 0 | 5 |
+| last60d | 2026-10-06 | 1 | 19 | 7 | 1 | 0 | 20 |
+| 90d | 2026-09-06 | 2 | 29 | 7 | 2 | 0 | 32 |
+| last180d | 2026-06-08 | 3 | 48 | 11 | 5 | 5 | 53 |
+| 360d | 2025-12-10 | 5 | 83 | 11 | 14 | 19 | 89 |
+| last720d | 2024-12-15 | 9 | 156 | 14 | 53 | 65 | 176 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for ncspot lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:55:09Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:00:02Z._
