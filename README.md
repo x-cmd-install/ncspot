@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,825 · **Forks**: 284 · **Open issues**: 766 · **Contributors**: 101
+- **Stars**: 6,826 · **Forks**: 284 · **Open issues**: 766 · **Contributors**: 101
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 5 | 5 | 0 | 0 | 5 |
-| last60d | 2026-10-06 | 1 | 19 | 7 | 1 | 0 | 20 |
-| 90d | 2026-09-06 | 2 | 29 | 7 | 2 | 0 | 32 |
-| last180d | 2026-06-08 | 3 | 48 | 11 | 5 | 5 | 53 |
-| 360d | 2025-12-10 | 5 | 83 | 11 | 14 | 19 | 89 |
-| last720d | 2024-12-15 | 9 | 156 | 14 | 53 | 65 | 176 |
+| 30d | 2026-11-06 | 1 | 5 | 5 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 1 | 18 | 6 | 1 | 0 | 0 |
+| 90d | 2026-09-07 | 2 | 28 | 7 | 2 | 0 | 0 |
+| last180d | 2026-06-09 | 3 | 48 | 11 | 5 | 5 | 0 |
+| 360d | 2025-12-11 | 5 | 83 | 11 | 13 | 18 | 0 |
+| last720d | 2024-12-16 | 9 | 155 | 14 | 52 | 65 | 176 |
 
 ## Release assets
 
@@ -79,6 +79,19 @@ Lowest-scoring checks:
 | [ncspot-v1.5.1-windows-x86_64.sha256](https://github.com/hrkfdn/ncspot/releases/download/v1.5.1/ncspot-v1.5.1-windows-x86_64.sha256) | 99 B | `native/win/x64` |
 | [ncspot-v1.5.1-windows-x86_64.zip](https://github.com/hrkfdn/ncspot/releases/download/v1.5.1/ncspot-v1.5.1-windows-x86_64.zip) | 5.8 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **54** distros on [repology.org](https://repology.org/project/ncspot). **26** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.5.0` | ⚠️ outdated |
+| Homebrew | `1.5.1` | ✅ latest |
+| Nix unstable | `1.5.1` | ✅ latest |
+| Void | `1.5.0` | ⚠️ outdated |
+| Alpine edge | `1.5.1` | ✅ latest |
+| openSUSE Tumbleweed | `1.5.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for ncspot lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ncspot` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +101,4 @@ Install metadata for ncspot lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:00:02Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:53:08Z._
