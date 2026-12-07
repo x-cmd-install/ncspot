@@ -1,36 +1,3 @@
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: ncspot
-  binname: ncspot
-  visiblename: ncspot
-  version: 1.5.0
-  origversion: 1.5.0-2
-  status: outdated
-  summary: Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the likes.
-  licenses:
-    - BSD-2-Clause
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: ncspot
-  binname: ncspot
-  visiblename: ncspot
-  version: 1.5.0
-  origversion: 1.5.0-2
-  status: outdated
-  summary: Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the likes.
-  licenses:
-    - BSD-2-Clause
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: ncspot
-  binname: ncspot
-  visiblename: ncspot
-  version: 1.5.0
-  origversion: 1.5.0-2
-  status: outdated
-  summary: Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the likes.
-  licenses:
-    - BSD-2-Clause
 - repo: alpine_3_18
   subrepo: community
   srcname: ncspot
@@ -107,17 +74,6 @@
   summary: Cross-platform ncurses Spotify client inspired by ncmpc and the likes
   maintainers:
     - jakub@jirutka.cz
-  licenses:
-    - BSD-2-Clause
-- repo: nix_stable_24_05
-  srcname: ncspot
-  visiblename: ncspot
-  version: 1.1.1
-  origversion: null
-  status: outdated
-  summary: Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the likes
-  maintainers:
-    - liff@iki.fi
   licenses:
     - BSD-2-Clause
 - repo: alpine_3_24
@@ -279,6 +235,50 @@
     - ZLIB
   categories:
     - media-sound
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: ncspot
+  binname: ncspot
+  visiblename: ncspot
+  version: 1.5.0
+  origversion: 1.5.0-2
+  status: outdated
+  summary: Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the likes.
+  licenses:
+    - BSD-2-Clause
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: ncspot
+  binname: ncspot
+  visiblename: ncspot
+  version: 1.5.0
+  origversion: 1.5.0-2
+  status: outdated
+  summary: Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the likes.
+  licenses:
+    - BSD-2-Clause
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: ncspot
+  binname: ncspot
+  visiblename: ncspot
+  version: 1.5.0
+  origversion: 1.5.0-2
+  status: outdated
+  summary: Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the likes.
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_24_05
+  srcname: ncspot
+  visiblename: ncspot
+  version: 1.1.1
+  origversion: null
+  status: outdated
+  summary: Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the likes
+  maintainers:
+    - liff@iki.fi
+  licenses:
+    - BSD-2-Clause
 - repo: nix_stable_24_11
   srcname: ncspot
   visiblename: ncspot
@@ -465,9 +465,9 @@
   srcname: audio/ncspot
   binname: ncspot
   visiblename: audio/ncspot
-  version: 1.5.0
+  version: 1.5.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Cross-platform ncurses Spotify client written in Rust
   maintainers:
     - pkgsrc-users@netbsd.org
