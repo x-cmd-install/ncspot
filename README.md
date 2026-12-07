@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.5.1` (2026-11-08)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-07
 - **Assets in release**: 10
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 700 · **Open PRs**: 21 · **Closed issues**: 578 · **Open issues**: 188 · **Commits**: 1429
+- **Releases**: 58 · **Merged PRs**: 701 · **Open PRs**: 21 · **Closed issues**: 578 · **Open issues**: 188 · **Commits**: 1430
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 5 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 1 | 18 | 6 | 1 | 0 | 0 |
-| 90d | 2026-09-07 | 2 | 28 | 7 | 2 | 0 | 0 |
-| last180d | 2026-06-09 | 3 | 48 | 11 | 5 | 5 | 0 |
-| 360d | 2025-12-11 | 5 | 83 | 11 | 13 | 18 | 0 |
-| last720d | 2024-12-16 | 9 | 155 | 14 | 52 | 65 | 176 |
+| 30d | 2026-11-07 | 1 | 6 | 5 | 0 | 0 | 5 |
+| last60d | 2026-10-08 | 1 | 19 | 6 | 1 | 0 | 20 |
+| 90d | 2026-09-08 | 2 | 29 | 7 | 2 | 0 | 31 |
+| last180d | 2026-06-10 | 3 | 49 | 11 | 5 | 5 | 51 |
+| 360d | 2025-12-12 | 5 | 84 | 11 | 13 | 18 | 87 |
+| last720d | 2024-12-17 | 9 | 156 | 14 | 52 | 65 | 176 |
 
 ## Release assets
 
@@ -81,7 +81,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **54** distros on [repology.org](https://repology.org/project/ncspot). **26** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
+Reported by **54** distros on [repology.org](https://repology.org/project/ncspot). **27** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -101,4 +101,4 @@ Install metadata for ncspot lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:53:08Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:39:45Z._
