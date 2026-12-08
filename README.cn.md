@@ -51,18 +51,18 @@ x install ncspot
 
 ## 累计统计
 
-- **发布数**: 58 · **已合并 PR**: 701 · **开放 PR**: 21 · **已关闭 issue**: 578 · **开放 issue**: 188 · **提交数**: 1430
+- **发布数**: 58 · **已合并 PR**: 701 · **开放 PR**: 22 · **已关闭 issue**: 578 · **开放 issue**: 188 · **提交数**: 1430
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 1 | 6 | 5 | 0 | 0 | 5 |
-| last60d | 2026-10-08 | 1 | 19 | 6 | 1 | 0 | 20 |
-| 90d | 2026-09-08 | 2 | 29 | 7 | 2 | 0 | 31 |
-| last180d | 2026-06-10 | 3 | 49 | 11 | 5 | 5 | 51 |
-| 360d | 2025-12-12 | 5 | 84 | 11 | 13 | 18 | 87 |
-| last720d | 2024-12-17 | 9 | 156 | 14 | 52 | 65 | 176 |
+| 30d | 2026-11-08 | 1 | 5 | 6 | 0 | 0 | 5 |
+| last60d | 2026-10-09 | 1 | 18 | 7 | 1 | 0 | 20 |
+| 90d | 2026-09-09 | 2 | 28 | 8 | 2 | 0 | 31 |
+| last180d | 2026-06-11 | 3 | 49 | 12 | 5 | 5 | 51 |
+| 360d | 2025-12-13 | 5 | 84 | 12 | 13 | 18 | 87 |
+| last720d | 2024-12-18 | 9 | 156 | 15 | 52 | 65 | 176 |
 
 ## Release 资产
 
@@ -79,19 +79,6 @@ x install ncspot
 | [ncspot-v1.5.1-windows-x86_64.sha256](https://github.com/hrkfdn/ncspot/releases/download/v1.5.1/ncspot-v1.5.1-windows-x86_64.sha256) | 99 B | `native/win/x64` |
 | [ncspot-v1.5.1-windows-x86_64.zip](https://github.com/hrkfdn/ncspot/releases/download/v1.5.1/ncspot-v1.5.1-windows-x86_64.zip) | 5.8 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/ncspot) 上共有 **54** 个发行版报告此项目。**27** 个 ✅ 已是最新上游版本，**25** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `1.5.0` | ⚠️ outdated |
-| Homebrew | `1.5.1` | ✅ latest |
-| Nix unstable | `1.5.1` | ✅ latest |
-| Void | `1.5.0` | ⚠️ outdated |
-| Alpine edge | `1.5.1` | ✅ latest |
-| openSUSE Tumbleweed | `1.5.1` | ✅ latest |
-
 ## 改进这些数据
 
 ncspot 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ncspot` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -101,4 +88,4 @@ ncspot 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261207.yml` · 2026-12-07T09:39:46Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T12:40:17Z._
