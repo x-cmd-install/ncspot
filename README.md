@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 5 | 6 | 0 | 0 | 5 |
-| last60d | 2026-10-09 | 1 | 18 | 7 | 1 | 0 | 20 |
-| 90d | 2026-09-09 | 2 | 28 | 8 | 2 | 0 | 31 |
-| last180d | 2026-06-11 | 3 | 49 | 12 | 5 | 5 | 51 |
-| 360d | 2025-12-13 | 5 | 84 | 12 | 13 | 18 | 87 |
-| last720d | 2024-12-18 | 9 | 156 | 15 | 52 | 65 | 176 |
+| 30d | 2026-11-09 | 0 | 5 | 6 | 0 | 0 | 5 |
+| last60d | 2026-10-10 | 1 | 15 | 6 | 1 | 0 | 20 |
+| 90d | 2026-09-10 | 2 | 28 | 8 | 2 | 0 | 31 |
+| last180d | 2026-06-12 | 3 | 49 | 12 | 5 | 5 | 51 |
+| 360d | 2025-12-14 | 5 | 84 | 12 | 13 | 18 | 87 |
+| last720d | 2024-12-19 | 9 | 156 | 15 | 52 | 65 | 176 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for ncspot lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:40:16Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:42:42Z._
