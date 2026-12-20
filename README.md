@@ -14,15 +14,15 @@ x install ncspot
 
 ## Code insight
 
-Total: **12,997** lines of code across **68** files in the top 5 languages.
+Total: **13,010** lines of code across **68** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,637 | 227 | 1,609 | 55 |
+| Rust | 12,650 | 227 | 1,611 | 55 |
 | Svg | 212 | 2 | 2 | 3 |
 | Toml | 132 | 2 | 18 | 3 |
 | Nix | 16 | 0 | 1 | 1 |
-| Markdown | 0 | 724 | 248 | 6 |
+| Markdown | 0 | 730 | 250 | 6 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.5.1` (2026-11-08)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-19
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 6,832 · **Forks**: 286 · **Open issues**: 766 · **Contributors**: 101
+- **Stars**: 6,831 · **Forks**: 286 · **Open issues**: 766 · **Contributors**: 103
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 701 · **Open PRs**: 23 · **Closed issues**: 578 · **Open issues**: 188 · **Commits**: 1430
+- **Releases**: 58 · **Merged PRs**: 705 · **Open PRs**: 19 · **Closed issues**: 580 · **Open issues**: 186 · **Commits**: 1433
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 3 | 7 | 0 | 0 | 5 |
-| last60d | 2026-10-20 | 1 | 12 | 7 | 1 | 0 | 19 |
-| 90d | 2026-09-20 | 2 | 26 | 9 | 2 | 0 | 31 |
-| last180d | 2026-06-22 | 3 | 44 | 11 | 5 | 4 | 48 |
-| 360d | 2025-12-24 | 5 | 81 | 13 | 11 | 16 | 85 |
-| last720d | 2024-12-29 | 9 | 153 | 16 | 51 | 64 | 174 |
+| 30d | 2026-11-20 | 0 | 7 | 3 | 0 | 0 | 5 |
+| last60d | 2026-10-21 | 1 | 15 | 3 | 1 | 0 | 14 |
+| 90d | 2026-09-21 | 2 | 29 | 5 | 2 | 0 | 33 |
+| last180d | 2026-06-23 | 3 | 48 | 6 | 5 | 3 | 49 |
+| 360d | 2025-12-25 | 5 | 85 | 9 | 11 | 16 | 86 |
+| last720d | 2024-12-30 | 9 | 154 | 12 | 52 | 63 | 176 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for ncspot lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:00:09Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:06:25Z._
