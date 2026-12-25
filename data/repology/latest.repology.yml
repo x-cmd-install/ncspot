@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: ncspot
+  visiblename: ncspot
+  version: 1.5.1
+  origversion: null
+  status: newest
+  summary: Cross-platform ncurses Spotify client written in Rust
 - repo: alpine_3_18
   subrepo: community
   srcname: ncspot
@@ -150,7 +157,7 @@
   binname: ncspot
   visiblename: audio/ncspot
   version: 1.5.1
-  origversion: null
+  origversion: 1.5.1_1
   status: newest
   summary: Ncurses Spotify client
   maintainers:
@@ -186,13 +193,6 @@
   origversion: null
   status: newest
   summary: Ncurses Spotify client written in Rust
-- repo: homebrew
-  srcname: ncspot
-  visiblename: ncspot
-  version: 1.5.1
-  origversion: null
-  status: newest
-  summary: Cross-platform ncurses Spotify client written in Rust
 - repo: liguros_stable
   srcname: media-sound/ncspot
   visiblename: media-sound/ncspot
@@ -400,7 +400,7 @@
     - ncspot-debugsource
   visiblename: ncspot
   version: 1.5.1
-  origversion: 1.5.1-1.1
+  origversion: 1.5.1-1.2
   status: newest
   summary: Cross-platform ncurses Spotify client written in Rust
   licenses:
@@ -466,7 +466,7 @@
   binname: ncspot
   visiblename: audio/ncspot
   version: 1.5.1
-  origversion: null
+  origversion: 1.5.1nb2
   status: newest
   summary: Cross-platform ncurses Spotify client written in Rust
   maintainers:
@@ -670,6 +670,18 @@
     - BSD-2-Clause AND (MIT OR Apache-2.0) AND (ISC AND (Apache-2.0 OR ISC)) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 OR BSL-1.0) AND (MIT OR Apache-2.0 OR Zlib) AND (0BSD OR MIT OR Apache-2.0) AND CDLA-Permissive-2.0 AND BSD-2-Clause AND Zlib AND MIT AND (LGPL-3.0-or-later OR MPL-2.0) AND ((MIT OR Apache-2.0) AND Unicode-3.0) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND Apache-2.0 AND MPL-2.0 AND Unicode-3.0 AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND (BSD-3-Clause OR Apache-2.0) AND BSL-1.0 AND ISC AND ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND BSD-3-Clause AND (MIT OR Apache-2.0 OR LGPL-2.1-or-later) AND (ISC AND (Apache-2.0 OR ISC) AND OpenSSL) AND (Unlicense OR MIT)
   categories:
     - Unspecified
+- repo: vaur
+  srcname: ncspot-git
+  binname: ncspot-git
+  visiblename: ncspot-git
+  version: 1.3.1
+  origversion: 1.3.1-1
+  status: rolling
+  summary: Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the likes.
+  maintainers:
+    - gugylucky@aur
+  licenses:
+    - BSD-2-Clause
 - repo: void_x86_64
   subrepo: x86_64
   srcname: ncspot
@@ -690,6 +702,6 @@
   version: 1.5.1
   origversion: 1.5.1-1
   status: newest
-  summary: Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the likes
+  summary: Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the likes.
   maintainers:
     - wonkru-dev@proton.me
