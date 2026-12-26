@@ -14,15 +14,15 @@ x install ncspot
 
 ## Code insight
 
-Total: **13,010** lines of code across **68** files in the top 5 languages.
+Total: **13,078** lines of code across **68** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,650 | 227 | 1,611 | 55 |
+| Rust | 12,717 | 227 | 1,624 | 55 |
 | Svg | 212 | 2 | 2 | 3 |
-| Toml | 132 | 2 | 18 | 3 |
+| Toml | 133 | 2 | 18 | 3 |
 | Nix | 16 | 0 | 1 | 1 |
-| Markdown | 0 | 730 | 250 | 6 |
+| Markdown | 0 | 733 | 252 | 6 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.5.1` (2026-11-08)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-25
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 6,833 · **Forks**: 288 · **Open issues**: 766 · **Contributors**: 103
+- **Stars**: 6,832 · **Forks**: 288 · **Open issues**: 766 · **Contributors**: 103
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 705 · **Open PRs**: 20 · **Closed issues**: 580 · **Open issues**: 186 · **Commits**: 1433
+- **Releases**: 58 · **Merged PRs**: 706 · **Open PRs**: 18 · **Closed issues**: 581 · **Open issues**: 185 · **Commits**: 1434
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 6 | 4 | 0 | 0 | 5 |
-| last60d | 2026-10-26 | 1 | 14 | 4 | 1 | 0 | 14 |
-| 90d | 2026-09-26 | 2 | 28 | 6 | 1 | 0 | 33 |
-| last180d | 2026-06-28 | 3 | 47 | 7 | 5 | 3 | 49 |
-| 360d | 2025-12-30 | 5 | 83 | 10 | 11 | 16 | 86 |
-| last720d | 2025-01-04 | 9 | 154 | 13 | 52 | 63 | 173 |
+| 30d | 2026-11-26 | 0 | 6 | 3 | 0 | 0 | 6 |
+| last60d | 2026-10-27 | 1 | 14 | 3 | 1 | 0 | 15 |
+| 90d | 2026-09-27 | 2 | 28 | 5 | 1 | 0 | 34 |
+| last180d | 2026-06-29 | 3 | 46 | 5 | 5 | 3 | 50 |
+| 360d | 2025-12-31 | 5 | 84 | 8 | 11 | 15 | 87 |
+| last720d | 2025-01-05 | 9 | 155 | 11 | 52 | 62 | 174 |
 
 ## Release assets
 
@@ -79,19 +79,6 @@ Lowest-scoring checks:
 | [ncspot-v1.5.1-windows-x86_64.sha256](https://github.com/hrkfdn/ncspot/releases/download/v1.5.1/ncspot-v1.5.1-windows-x86_64.sha256) | 99 B | `native/win/x64` |
 | [ncspot-v1.5.1-windows-x86_64.zip](https://github.com/hrkfdn/ncspot/releases/download/v1.5.1/ncspot-v1.5.1-windows-x86_64.zip) | 5.8 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **55** distros on [repology.org](https://repology.org/project/ncspot). **27** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.5.0` | ⚠️ outdated |
-| Homebrew | `1.5.1` | ✅ latest |
-| Nix unstable | `1.5.1` | ✅ latest |
-| Void | `1.5.0` | ⚠️ outdated |
-| Alpine edge | `1.5.1` | ✅ latest |
-| openSUSE Tumbleweed | `1.5.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ncspot lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ncspot` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +88,4 @@ Install metadata for ncspot lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:25:52Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T07:05:40Z._
